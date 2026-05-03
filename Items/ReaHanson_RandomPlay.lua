@@ -1,4 +1,4 @@
--- @description Folder-Aware Play Tool (Skip Child Items)
+﻿-- @description Folder-Aware Play Tool (Skip Child Items)
 -- @author Gemini
 -- @version 5.0
 
