@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <index version="1" name="ReaHanson Script" commit="388df37a6b3c6b30975b6b129c230c61e99ea011">
   <category name="Items">
-    <reapack name="Folder-Aware Play Tool (Skip Child Items)" type="script" desc="Folder-Aware Play Tool (Skip Child Items)">
+    <reapack name="RandomPlay" type="script" desc="RandomPlay">
       <metadata>
         <description><![CDATA[Folder-aware play tool for selected media items.]]></description>
         <link rel="website" href="https://github.com/Hansonwav/ReaHanson_Script">GitHub repository</link>

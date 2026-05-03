@@ -12,4 +12,4 @@ https://github.com/Hansonwav/ReaHanson_Script/raw/main/index.xml
 
 ## Scripts
 
-- `Items/ReaHanson_RandomPlay.lua` - folder-aware play tool for selected media items.
+- `Items/ReaHanson_RandomPlay.lua` - RandomPlay.
