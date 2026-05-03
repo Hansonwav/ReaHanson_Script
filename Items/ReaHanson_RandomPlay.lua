@@ -1,6 +1,6 @@
 ﻿-- @description Folder-Aware Play Tool (Skip Child Items)
 -- @author Gemini
--- @version 5.0
+-- @version 1.0
 
 local mode = 0 -- 0: 序列, 1: 智能随机, 2: 完全随机
 local last_index = -1
