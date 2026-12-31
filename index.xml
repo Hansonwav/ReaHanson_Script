@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="ReaHanson Script" commit="ad1f20de9d77a04c4f28e909de005618039051c5">
+<index version="1" name="ReaHanson Script" commit="2659b89236338d9340caf9159f68dba2de7d7b20">
   <category name="Items">
     <reapack name="RandomPlay" type="script" desc="RandomPlay">
       <metadata>
@@ -8,6 +8,26 @@
       </metadata>
       <version name="1.0" author="Hansonwav" time="2026-05-03T04:10:39Z">
         <source main="main" type="script" file="ReaHanson_RandomPlay.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/ad1f20de9d77a04c4f28e909de005618039051c5/Items/ReaHanson_RandomPlay.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <category name="Markers">
+    <reapack name="MarkerPad" type="script" desc="MarkerPad">
+      <metadata>
+        <description><![CDATA[Create and edit REAPER project markers with six presets, a color palette and a lockable time display. Chinese UI. Tested with REAPER 7.82 on Windows x64. Install js_ReaScriptAPI for the native window or ReaImGui 0.10 for the fallback. Run MarkerPad - Toggle marker editing once to enable click editing and again before uninstalling.]]></description>
+        <link rel="website" href="https://github.com/Hansonwav/ReaHanson_Script/tree/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad">Setup and source code</link>
+      </metadata>
+      <version name="1.0" author="Hansonwav" time="2026-12-31T08:04:11Z">
+        <source main="main" type="script" file="MarkerPad/MarkerPad - New marker.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/MarkerPad%20-%20New%20marker.lua</source>
+        <source main="main" type="script" file="MarkerPad/MarkerPad - Quick marker.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/MarkerPad%20-%20Quick%20marker.lua</source>
+        <source main="main" type="script" file="MarkerPad/MarkerPad - Toggle marker editing.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/MarkerPad%20-%20Toggle%20marker%20editing.lua</source>
+        <source main="main" type="script" file="MarkerPad/MarkerPad - Edit clicked marker.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/MarkerPad%20-%20Edit%20clicked%20marker.lua</source>
+        <source main="main" type="script" file="MarkerPad/MarkerPad - Region double click.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/MarkerPad%20-%20Region%20double%20click.lua</source>
+        <source type="script" file="MarkerPad/lib/marker.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/lib/marker.lua</source>
+        <source type="script" file="MarkerPad/lib/bindings.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/lib/bindings.lua</source>
+        <source type="script" file="MarkerPad/lib/dialog.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/lib/dialog.lua</source>
+        <source type="script" file="MarkerPad/lib/window.lua">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/lib/window.lua</source>
+        <source platform="win64" type="script" file="MarkerPad/lib/MarkerPadWindow.exe">https://github.com/Hansonwav/ReaHanson_Script/raw/2659b89236338d9340caf9159f68dba2de7d7b20/Markers/MarkerPad/lib/MarkerPadWindow.exe</source>
       </version>
     </reapack>
   </category>
